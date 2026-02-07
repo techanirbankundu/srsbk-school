@@ -66,6 +66,7 @@ const Footer: React.FC = () => {
 
                 <div className="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center text-slate-500 text-xs">
                     <p>&copy; 2026 SRSBK SCHOOL. All Rights Reserved. Managed with excellence.</p>
+                    <p>Designed & Developed by <a href="https://www.eletminal.in" target="_blank" rel="noopener noreferrer">ELETMINAL</a></p>
                     <div className="flex gap-6 mt-4 md:mt-0">
                         <Link to="/privacy-policy" className="hover:text-white transition-colors">Privacy Policy</Link>
                         <Link to="/terms-of-service" className="hover:text-white transition-colors">Terms of Service</Link>
